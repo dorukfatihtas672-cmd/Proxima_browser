@@ -1,0 +1,2 @@
+THIS IS NOT A BROWSER OWNED BY GOOGLE. IT MAKED BY PROXIMA STUDIOS. BY 1 PEOPLE. AND THAT 1 PEOPLE IS ME. 
+Virustotal link: https://www.virustotal.com/gui/file/fa2197e6d56bab702b8b819ac628e69de86c4b439d29e0e26af74f3ffc1774d7?nocache=1
